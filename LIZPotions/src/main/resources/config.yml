@@ -1,0 +1,30 @@
+# Activate the potion shop?
+shop-enabled: true
+
+messages:
+  no-vault: "&cVault/Economy not found. Potion shop has been disabled.."
+  reloaded: "&aConfig reload!"
+  insufficient-funds: "&cYou don't have enough money. It costs &f$%cost%&&c."
+  bought: "&aYou bought the potion &f%potion% &afor &f$%cost%&a!"
+  inventory-full: "&cYour inventory is full!"
+
+# List of potions.
+potions:
+  speed_strength:
+    name: "&bPotion Turbo"
+    lore:
+      - "&7Uma mistura rara"
+      - "&7Te da força e velocidade"
+    effects: ["SPEED;2", "INCREASE_DAMAGE;2", "NIGHT_VISION;1"]
+    # In seconds.
+    time: 600
+    # To be used in the potion shop if activated.
+    cost: 500
+
+  invisibility:
+    name: "&7Potion Fantasma"
+    lore:
+      - "&7Ninguem vai te ver por um tempo..."
+    effects: ["INVISIBILITY;1"]
+    time: 300
+    cost: 800

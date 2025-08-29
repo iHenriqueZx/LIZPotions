@@ -1,0 +1,11 @@
+br\com\henriplugins\gui\PotionShopGUI.class
+br\com\henriplugins\listeners\PotionDrinkListener.class
+br\com\henriplugins\commands\PotCommand.class
+br\com\henriplugins\listeners\ShopListener.class
+br\com\henriplugins\config\ConfigManager.class
+br\com\henriplugins\economy\VaultHook.class
+br\com\henriplugins\LIZPotions.class
+br\com\henriplugins\utils\PotionEffectParser.class
+br\com\henriplugins\commands\PotAdminCommand.class
+br\com\henriplugins\models\CustomPotion.class
+br\com\henriplugins\utils\ItemBuilder.class

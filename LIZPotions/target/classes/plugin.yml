@@ -1,0 +1,23 @@
+  name: LIZPotions
+  version: '1.0'
+  softdepend: [Vault]
+  main: br.com.henriplugins.LIZPotions
+  commands:
+    pot:
+      description: Abre a loja de poções personalizadas
+      usage: /pot
+      aliases: [potions, potshop, pots]
+      permission: lizpotions.pot
+    lizpotions:
+      description: Reload
+      usage: /lizpotions reload
+      permission: lizpotions.admin
+    potadmin:
+      description: Comando administrativo de poções
+      usage: /potadmin give <nick> <quantia> <poção>
+      permission: lizpotions.admin
+  permissions:
+    lizpotions.pot:
+      default: true
+    lizpotions.admin:
+      default: op
